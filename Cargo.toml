@@ -1,0 +1,8 @@
+[package]
+name = "attos-realtime"
+version = "0.1.0"
+edition = "2021"
+description = "Atto OS realtime contract validation: period/deadline/budget bounds, WCET vs period, fail-closed"
+license = "Apache-2.0"
+
+[dependencies]
